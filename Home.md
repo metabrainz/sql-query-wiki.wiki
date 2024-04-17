@@ -9,3 +9,4 @@ Queries collected here so far:
 * [Unaccent and remove non-word characters](https://github.com/metabrainz/sql-query-wiki/wiki/Unaccent,-lower-case-and-remove-all-non-word-characters-from-a-string)
 * [Create a recording -> tags table](https://github.com/metabrainz/sql-query-wiki/wiki/Create-a-recording_mbid----(recording,-release,-release-group)-tags-table)
 * [Explode all releases](https://github.com/metabrainz/sql-query-wiki/wiki/Explode-all-releases-into-one-table...-(for-use-only-with-Excel-idiots))
+* [Create artist_country table](https://github.com/metabrainz/sql-query-wiki/wiki/Create-artist_country-table)
