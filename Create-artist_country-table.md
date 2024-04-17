@@ -1,5 +1,6 @@
 This creates a table off all artists that have a known origin country:
 
+```
 SELECT * INTO artist_country FROM (  
     (SELECT artist.gid AS artist,
             area.gid AS area 
@@ -14,3 +15,4 @@ SELECT * INTO artist_country FROM (
        JOIN area ON ac.parent = area.id
       WHERE area.type = 1) 
     ) AS alias; 
+```
